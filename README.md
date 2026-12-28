@@ -26,7 +26,7 @@ The opening animation (photographs dealt like cards) plays once per browser sess
 
 Any static host works.
 
-- **GitHub Pages:** Settings → Pages → Deploy from a branch → `main`, `/ (root)`. Pages on a free account needs a public repository.
+- **GitHub Pages:** this repository has a workflow at `.github/workflows/pages.yml` that publishes on every push to `main`. Turn it on once under Settings → Pages → Source → GitHub Actions. Pages on a free account needs a public repository.
 - **Cloudflare Pages, Netlify or Vercel:** connect the repository, leave the build command empty, and set the output folder to `/`. These work with a private repository.
 
 `index.html` carries `<meta name="robots" content="noindex">` so search engines skip the prototype. Remove it at launch.
